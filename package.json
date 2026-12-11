@@ -165,29 +165,35 @@
     "clsx": "^2.1.1"
   },
   "devDependencies": {
-    "@rollup/plugin-typescript": "^12.3.0",
+    "@rollup/plugin-typescript": "^12.4.0",
     "@fleetia/config": "^1.0.0",
     "@fleetia/test-utils": "^0.1.0",
-    "@storybook/addon-docs": "^10.3.1",
-    "@storybook/react": "^10.3.1",
-    "@storybook/react-vite": "^10.3.1",
-    "@testing-library/react": "^16.3.0",
-    "@types/react": "^19.2.14",
-    "@types/react-dom": "^19.2.3",
-    "@vanilla-extract/css": "^1.20.0",
-    "@vanilla-extract/rollup-plugin": "^1.5.3",
-    "@vanilla-extract/vite-plugin": "^5.2.1",
-    "@vitejs/plugin-react": "^6.0.0",
-    "eslint": "^9.39.4",
-    "happy-dom": "^17.4.4",
-    "react": "^19.2.4",
-    "react-dom": "^19.2.4",
-    "rollup": "^4.60.0",
-    "storybook": "^10.3.1",
+    "@storybook/addon-docs": "^10.6.10",
+    "@storybook/react": "^10.6.10",
+    "@storybook/react-vite": "^10.6.10",
+    "@testing-library/react": "^16.3.3",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "@vanilla-extract/css": "^1.21.3",
+    "@vanilla-extract/rollup-plugin": "^1.5.4",
+    "@vanilla-extract/vite-plugin": "^5.2.6",
+    "@vitejs/plugin-react": "^6.3.1",
+    "eslint": "^9.39.5",
+    "happy-dom": "^21.0.4",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "rollup": "^4.70.2",
+    "storybook": "^10.6.10",
     "typescript": "~5.9.3",
-    "vite": "^8.0.0",
-    "vite-plugin-dts": "^4.5.4",
-    "vitest": "^3.1.4"
+    "vite": "^8.4.2",
+    "vite-plugin-dts": "^5.1.2",
+    "vitest": "^4.1.12"
+  },
+  "pnpm": {
+    "overrides": {
+      "@joshwooding/vite-plugin-react-docgen-typescript>glob": "^14.0.6",
+      "@vanilla-extract/css>css-what": "^8.1.0"
+    }
   },
   "packageManager": "pnpm@10.32.1+sha512.a706938f0e89ac1456b6563eab4edf1d1faf3368d1191fc5c59790e96dc918e4456ab2e67d613de1043d2e8c81f87303e6b40d4ffeca9df15ef1ad567348f2be"
 }
